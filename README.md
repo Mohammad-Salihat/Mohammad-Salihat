@@ -1,4 +1,4 @@
-# Hi, I'm Salihat.
+# Hi there🙋🏾‍♀️, I'm Salihat.
 
 ## About Me
 I’m a Computer Science graduate transitioning into cybersecurity, with an interest in security operations (SOC) and GRC. Coming from a technical background, I became interested in how systems are protected, how threats are detected in real time, and how organizations manage risk and compliance.
